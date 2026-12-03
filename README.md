@@ -36,3 +36,7 @@
 <p align="center">
   <img alt="AWS, Terraform, Cloudflare, Git, GitHub, GitHub Actions, Linux, Ubuntu, VS Code, npm" src="https://skillicons.dev/icons?i=aws,terraform,cloudflare,git,github,githubactions,linux,ubuntu,vscode,npm&amp;perline=5" />
 </p>
+
+<p align="center">
+  <img alt="Profile views" src="https://komarev.com/ghpvc/?username=emar27181&amp;color=2ea043&amp;style=flat-square&amp;label=Profile+views" />
+</p>
