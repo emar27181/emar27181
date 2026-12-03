@@ -2,6 +2,9 @@ name: Profile 3D Contributions
 
 on:
   workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/profile-3d.yml'
   schedule:
     - cron: "17 18 * * *"
 
@@ -21,6 +24,42 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
+      - name: Generate contribution calendar
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PROFILE_USER: ${{ github.repository_owner }}
+        run: |
+          gh api graphql -f query='query($login:String!){user(login:$login){contributionsCollection{contributionCalendar{totalContributions weeks{contributionDays{date weekday contributionCount}}}}}}' -f login="$PROFILE_USER" > /tmp/calendar.json
+          python3 - <<'PY'
+          import json, datetime, pathlib
+          c = json.load(open('/tmp/calendar.json'))['data']['user']['contributionsCollection']['contributionCalendar']
+          weeks = c['weeks']
+          for theme, fg, colors in [('light','#57606a',['#ebedf0','#9be9a8','#40c463','#30a14e','#216e39']),('dark','#8b949e',['#161b22','#0e4429','#006d32','#26a641','#39d353'])]:
+              p = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 146" role="img" aria-label="GitHub contribution calendar">',f'<g font-family="Arial,sans-serif" font-size="11" fill="{fg}">']
+              last = None
+              for i,w in enumerate(weeks):
+                  for d in w['contributionDays']:
+                      date = datetime.date.fromisoformat(d['date'])
+                      x = 35+i*14
+                      y = 25+d['weekday']*14
+                      n = d['contributionCount']
+                      level = 0 if n==0 else 1 if n<=3 else 2 if n<=9 else 3 if n<=19 else 4
+                      if date.month != last and d['weekday'] in (0,1):
+                          if i < len(weeks)-1:
+                              p.append(f'<text x="{x}" y="15">{date.strftime("%b")}</text>')
+                          last=date.month
+                      p.append(f'<rect x="{x}" y="{y}" width="11" height="11" rx="2" fill="{colors[level]}"><title>{date}: {n} contributions</title></rect>')
+              for day,label in [(1,'Mon'),(3,'Wed'),(5,'Fri')]:
+                  p.append(f'<text x="2" y="{34+day*14}">{label}</text>')
+              p.append(f'<text x="35" y="139">{c["totalContributions"]} contributions in the last year</text>')
+              p.append('<text x="674" y="139">Less</text>')
+              for j,color in enumerate(colors):
+                  p.append(f'<rect x="{700+j*13}" y="129" width="10" height="10" rx="2" fill="{color}"/>')
+              p.append('<text x="771" y="139">More</text></g></svg>')
+              out=pathlib.Path('profile-3d-contrib')/f'calendar-{theme}.svg'
+              out.parent.mkdir(exist_ok=True)
+              out.write_text(''.join(p))
+          PY
       - name: Commit generated SVG only when changed
         run: |
           git config user.name github-actions
