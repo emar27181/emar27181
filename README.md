@@ -15,14 +15,12 @@
 
 ## Projects
 
-### WebOS
-
 <p align="center">
-  <a href="https://develop--sandbox-hub.netlify.app/sandbox/web-os/"><img src="./assets/webos-iphone.svg" alt="WebOS — iPhone-style preview of public projects" width="220" /></a>
+  <a href="https://develop--sandbox-hub.netlify.app/sandbox/web-os/"><img src="./assets/webos-iphone.svg" alt="iPhone-style preview of public projects" width="220" /></a>
 </p>
 
 <p align="center">
-  <a href="https://develop--sandbox-hub.netlify.app/sandbox/web-os/">Open WebOS (development preview)</a><br />
+  <a href="https://develop--sandbox-hub.netlify.app/sandbox/web-os/">Explore projects</a><br />
   <sub>Static illustration · Click to open the launcher · Development deployment may be unavailable.</sub>
 </p>
 
