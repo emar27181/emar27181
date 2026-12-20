@@ -105,17 +105,12 @@
   </picture>
 </p>
 
-<details>
-  <summary>3D contribution view</summary>
-
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-green.svg" />
     <img alt="3D GitHub contributions" src="./profile-3d-contrib/profile-green.svg" width="100%" />
   </picture>
 </p>
-
-</details>
 
 <p align="center">
   <img alt="Profile views" src="https://komarev.com/ghpvc/?username=emar27181&amp;color=2ea043&amp;style=flat-square&amp;label=Profile+views" />
