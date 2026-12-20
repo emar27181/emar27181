@@ -11,7 +11,9 @@
 
 </div>
 
-## WebOS
+## Projects
+
+### WebOS
 
 <p align="center">
   <a href="https://develop--sandbox-hub.netlify.app/sandbox/web-os/"><img src="./assets/webos-iphone.svg" alt="WebOS — iPhone-style preview of public projects" width="220" /></a>
@@ -21,34 +23,6 @@
   <a href="https://develop--sandbox-hub.netlify.app/sandbox/web-os/">Open WebOS (development preview)</a><br />
   <sub>Static illustration · Click to open the launcher · Development deployment may be unavailable.</sub>
 </p>
-
-## Activity
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/monthly-dark.svg" />
-    <img alt="Monthly GitHub contributions, with category breakdown when available" src="./profile-3d-contrib/monthly-light.svg" width="100%" />
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/calendar-dark.svg" />
-    <img alt="GitHub contribution calendar" src="./profile-3d-contrib/calendar-light.svg" width="100%" />
-  </picture>
-</p>
-
-<details>
-  <summary>3D contribution view</summary>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-green.svg" />
-    <img alt="3D GitHub contributions" src="./profile-3d-contrib/profile-green.svg" width="100%" />
-  </picture>
-</p>
-
-</details>
 
 ## Tech Stack
 
@@ -114,6 +88,34 @@
   <img alt="Claude Code" src="https://img.shields.io/badge/Claude%20Code-C15F3C?style=flat-square&amp;logo=claudecode&amp;logoColor=white" />
   <img alt="Herdr" src="https://img.shields.io/badge/Herdr-414B5A?style=flat-square" />
 </p>
+
+## Activity
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/monthly-dark.svg" />
+    <img alt="Monthly GitHub contributions, with category breakdown when available" src="./profile-3d-contrib/monthly-light.svg" width="100%" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/calendar-dark.svg" />
+    <img alt="GitHub contribution calendar" src="./profile-3d-contrib/calendar-light.svg" width="100%" />
+  </picture>
+</p>
+
+<details>
+  <summary>3D contribution view</summary>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-green.svg" />
+    <img alt="3D GitHub contributions" src="./profile-3d-contrib/profile-green.svg" width="100%" />
+  </picture>
+</p>
+
+</details>
 
 <p align="center">
   <img alt="Profile views" src="https://komarev.com/ghpvc/?username=emar27181&amp;color=2ea043&amp;style=flat-square&amp;label=Profile+views" />
