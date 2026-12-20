@@ -15,7 +15,13 @@
         "Leaflet"
       ],
       "icon": "train-front",
-      "appIcon": "flex-rail.png"
+      "appIcon": "flex-rail.png",
+      "ja": {
+        "title": "Flex Railway Map",
+        "description": "Flex Railway Map は、情報が多すぎる路線図を必要な路線だけに絞って見やすく表示できるサービスです。",
+        "summary": "路線図を必要な路線だけに絞って見やすく表示できるサービスです．"
+      },
+      "summary": "A railway map site that shows only the lines you need."
     },
     {
       "id": "hit-flow",
@@ -31,7 +37,13 @@
         "Rapier"
       ],
       "icon": "crosshair",
-      "appIcon": "hit-flow.svg"
+      "appIcon": "hit-flow.svg",
+      "ja": {
+        "title": "Hit Flow",
+        "description": "ブラウザで遊べるFPS・ミニゲーム。",
+        "summary": "ブラウザで遊べるFPS・ミニゲーム。"
+      },
+      "summary": "Browser-based FPS and minigames."
     },
     {
       "id": "md2d",
@@ -42,7 +54,13 @@
       "image": "https://raw.githubusercontent.com/emar27181/my-homepage-project-Resume/f669026784873aaa07dae876dbda8da9e30f700a/src/assets/projects/md2d.jpg",
       "technologies": [],
       "icon": "presentation",
-      "appIcon": "md2d.svg"
+      "appIcon": "md2d.svg",
+      "ja": {
+        "title": "MD2D",
+        "description": "Markdownからスライドを作成しPPTXなどに出力。",
+        "summary": "Markdownからスライドを作成しPPTXなどに出力。"
+      },
+      "summary": "Create slides from Markdown and export to PPTX and other formats."
     },
     {
       "id": "gallery-portfolio",
@@ -53,7 +71,13 @@
       "image": "https://raw.githubusercontent.com/emar27181/my-homepage-project-Resume/f669026784873aaa07dae876dbda8da9e30f700a/src/assets/projects/gallery-portfolio.jpg",
       "technologies": [],
       "icon": "images",
-      "appIcon": "gallery-sign.png"
+      "appIcon": "gallery-sign.png",
+      "ja": {
+        "title": "ギャラリーポートフォリオ",
+        "description": "制作したイラストや動画などをグリッド上に展示しています．",
+        "summary": "制作したイラストや動画などをグリッド上に展示しています．"
+      },
+      "summary": "Displaying illustrations and videos I created in a grid layout."
     },
     {
       "id": "memorio",
@@ -69,7 +93,13 @@
         "Cytoscape.js"
       ],
       "icon": "network",
-      "appIcon": "memorio.png"
+      "appIcon": "memorio.png",
+      "ja": {
+        "title": "Memorio",
+        "description": "記憶や知識の関係をグラフで探索するツール。",
+        "summary": "記憶や知識の関係をグラフで探索するツール。"
+      },
+      "summary": "Explore connections between memories and knowledge."
     },
     {
       "id": "music-atlas",
@@ -86,7 +116,13 @@
         "Terraform"
       ],
       "icon": "audio-lines",
-      "appIcon": "music-atlas.png"
+      "appIcon": "music-atlas.png",
+      "ja": {
+        "title": "Music Atlas",
+        "description": "聴いている音楽の統計をまとめたサイトです．どの曲がカラオケに向いているかの分析や、聴いている曲の分布をプロットで統計的に確認できます．",
+        "summary": "聴いている音楽の統計をまとめたサイトです．カラオケ向きの曲も分析できます．"
+      },
+      "summary": "Statistics on the music I listen to, including karaoke analysis."
     },
     {
       "id": "game-portfolio",
@@ -97,7 +133,13 @@
       "image": "https://raw.githubusercontent.com/emar27181/my-homepage-project-Resume/f669026784873aaa07dae876dbda8da9e30f700a/src/assets/projects/game-portfolio.jpg",
       "technologies": [],
       "icon": "gamepad-2",
-      "appIcon": "game-portfolio.svg"
+      "appIcon": "game-portfolio.svg",
+      "ja": {
+        "title": "ゲーム用ポートフォリオ",
+        "description": "ゲームアカウントに関する情報やプレイ実績をまとめたポートフォリオサイトです。",
+        "summary": "ゲームアカウントの情報やプレイ実績をまとめたサイトです．"
+      },
+      "summary": "A portfolio of my gaming accounts and play records."
     },
     {
       "id": "portfolio",
@@ -111,7 +153,13 @@
         "Tailwind CSS"
       ],
       "icon": "briefcase-business",
-      "appIcon": "portfolio.png"
+      "appIcon": "portfolio.png",
+      "ja": {
+        "title": "ポートフォリオ",
+        "description": "経歴などをまとめたポートフォリオサイトです．",
+        "summary": "経歴などをまとめたポートフォリオサイトです．"
+      },
+      "summary": "A portfolio site summarizing my career and achievements."
     },
     {
       "id": "smoke-atlas",
@@ -122,7 +170,13 @@
       "image": "https://raw.githubusercontent.com/emar27181/my-homepage-project-Resume/f669026784873aaa07dae876dbda8da9e30f700a/src/assets/projects/smoke-atlas.jpg",
       "technologies": [],
       "icon": "cigarette",
-      "appIcon": "smoke-map-cigarette.svg"
+      "appIcon": "smoke-map-cigarette.svg",
+      "ja": {
+        "title": "Smoke Atlas",
+        "description": "指定喫煙所を地図で確認できるWebアプリ。",
+        "summary": "指定喫煙所を地図で確認できるWebアプリ。"
+      },
+      "summary": "A map of designated smoking areas."
     },
     {
       "id": "valorant-point-viewer",
@@ -133,7 +187,13 @@
       "image": "https://raw.githubusercontent.com/emar27181/my-homepage-project-Resume/f669026784873aaa07dae876dbda8da9e30f700a/src/assets/projects/valorant-point-viewer.jpg",
       "technologies": [],
       "icon": "map",
-      "appIcon": "valo-map.png"
+      "appIcon": "valo-map.png",
+      "ja": {
+        "title": "VALORANT Point Viewer",
+        "description": "VALORANTの各マップの定点動画をマップ上で確認できるWebサイトです。忘れがちな定点の動画をマップの座標に基づいて確認するツールとして制作しました。",
+        "summary": "VALORANTの各マップの定点動画をマップ上で確認できるサイトです．"
+      },
+      "summary": "Watch VALORANT lineup videos pinned to each map."
     },
     {
       "id": "takus",
@@ -144,7 +204,13 @@
       "image": "https://raw.githubusercontent.com/emar27181/my-homepage-project-Resume/f669026784873aaa07dae876dbda8da9e30f700a/src/assets/projects/takus.jpg",
       "technologies": [],
       "icon": "wallet",
-      "appIcon": "takus.png"
+      "appIcon": "takus.png",
+      "ja": {
+        "title": "TAKUS",
+        "description": "研修で作成したサイトを普段から利用できるように模倣・再構成したサイトです．",
+        "summary": "研修で作成したサイトを普段使いできるように再構成しました．"
+      },
+      "summary": "A training project rebuilt for everyday use."
     },
     {
       "id": "window-brain",
@@ -155,7 +221,13 @@
       "image": "https://raw.githubusercontent.com/emar27181/my-homepage-project-Resume/f669026784873aaa07dae876dbda8da9e30f700a/src/assets/projects/window-brain.jpg",
       "technologies": [],
       "icon": "layout-dashboard",
-      "appIcon": "window-brain.svg"
+      "appIcon": "window-brain.svg",
+      "ja": {
+        "title": "Window Brain",
+        "description": "作業中に使わないモニターを活用するためのサイトです．時計・BGM・天気などをウィジェットとして自由に配置し、おしゃれにカスタマイズできます．",
+        "summary": "使っていないモニターに時計・BGM・天気などのウィジェットを配置できるサイトです．"
+      },
+      "summary": "Turn an unused monitor into a customizable widget dashboard."
     },
     {
       "id": "pad-atras",
@@ -166,7 +238,13 @@
       "image": "https://raw.githubusercontent.com/emar27181/my-homepage-project-Resume/f669026784873aaa07dae876dbda8da9e30f700a/src/assets/projects/pad-atras.jpg",
       "technologies": [],
       "icon": "puzzle",
-      "appIcon": "pad-atras.svg"
+      "appIcon": "pad-atras.svg",
+      "ja": {
+        "title": "PAD Atras（開発中）",
+        "description": "手持ちモンスターを基に編成を支援する非公式ツール。",
+        "summary": "手持ちモンスターを基に編成を支援する非公式ツール。"
+      },
+      "summary": "An unofficial team-building tool based on owned monsters."
     },
     {
       "id": "color-recommend",
@@ -177,7 +255,13 @@
       "image": "https://raw.githubusercontent.com/emar27181/my-homepage-project-Resume/f669026784873aaa07dae876dbda8da9e30f700a/src/assets/projects/color-recommend.jpg",
       "technologies": [],
       "icon": "palette",
-      "appIcon": "color-recommend.svg"
+      "appIcon": "color-recommend.svg",
+      "ja": {
+        "title": "色相・トーン推薦アプリ",
+        "description": "研究内容のイラスト制作における色の推薦のデモを公開しています．",
+        "summary": "研究内容のイラスト制作における色の推薦のデモを公開しています．"
+      },
+      "summary": "A demo of my research on color recommendation for illustration."
     },
     {
       "id": "throw-flow-darts",
@@ -188,7 +272,13 @@
       "image": "https://raw.githubusercontent.com/emar27181/my-homepage-project-Resume/f669026784873aaa07dae876dbda8da9e30f700a/src/assets/projects/throw-flow-darts.jpg",
       "technologies": [],
       "icon": "target",
-      "appIcon": "throw-flow-darts.png"
+      "appIcon": "throw-flow-darts.png",
+      "ja": {
+        "title": "ThrowFlowDarts",
+        "description": "無機質になりがちな自宅でのダーツの記録を、音とデザインでゲームのように楽しく記録できるアプリです．",
+        "summary": "自宅でのダーツの記録を、音とデザインでゲームのように楽しめるアプリです．"
+      },
+      "summary": "At-home darts scorekeeping made game-like with sound and design."
     },
     {
       "id": "lvme",
@@ -199,7 +289,13 @@
       "image": "https://raw.githubusercontent.com/emar27181/my-homepage-project-Resume/f669026784873aaa07dae876dbda8da9e30f700a/src/assets/projects/lvme.jpg",
       "technologies": [],
       "icon": "heart-pulse",
-      "appIcon": "lvme.png"
+      "appIcon": "lvme.png",
+      "ja": {
+        "title": "LVME",
+        "description": "生活習慣の記録とキャラクター育成。",
+        "summary": "生活習慣の記録とキャラクター育成。"
+      },
+      "summary": "Habit tracking and character progression."
     },
     {
       "id": "board-game-craft",
@@ -210,7 +306,13 @@
       "image": "https://raw.githubusercontent.com/emar27181/my-homepage-project-Resume/f669026784873aaa07dae876dbda8da9e30f700a/src/assets/projects/board-game-craft.jpg",
       "technologies": [],
       "icon": "dice-5",
-      "appIcon": "board-game-craft.png"
+      "appIcon": "board-game-craft.png",
+      "ja": {
+        "title": "Board Game Craft",
+        "description": "ボードゲームを制作しブラウザで遊べるツール。",
+        "summary": "ボードゲームを制作しブラウザで遊べるツール。"
+      },
+      "summary": "Create and play board games in the browser."
     },
     {
       "id": "card-pocket",
@@ -221,7 +323,13 @@
       "image": "https://raw.githubusercontent.com/emar27181/my-homepage-project-Resume/f669026784873aaa07dae876dbda8da9e30f700a/src/assets/projects/card-pocket.jpg",
       "technologies": [],
       "icon": "credit-card",
-      "appIcon": "card-pocket.svg"
+      "appIcon": "card-pocket.svg",
+      "ja": {
+        "title": "Card Pocket（デモ）",
+        "description": "持ち運びの面倒な会員証をデジタルで管理するサービスです．現在製作途中のデモサイトです．",
+        "summary": "会員証をデジタルで管理するサービスです．現在製作中のデモです．"
+      },
+      "summary": "Manage membership cards digitally. A work-in-progress demo."
     },
     {
       "id": "mahjong-yaku-visualizer",
@@ -232,7 +340,13 @@
       "image": "https://raw.githubusercontent.com/emar27181/my-homepage-project-Resume/f669026784873aaa07dae876dbda8da9e30f700a/src/assets/projects/mahjong-yaku-visualizer.jpg",
       "technologies": [],
       "icon": "grid-2x2",
-      "appIcon": "mahjong-yaku-visualizer.svg"
+      "appIcon": "mahjong-yaku-visualizer.svg",
+      "ja": {
+        "title": "麻雀役ビジュアライザー",
+        "description": "麻雀の役を視覚的に確認できるWebサイトです。",
+        "summary": "麻雀の役を視覚的に確認できるWebサイトです。"
+      },
+      "summary": "A website for visually checking mahjong winning hands."
     },
     {
       "id": "way-point-map",
@@ -243,7 +357,13 @@
       "image": "https://raw.githubusercontent.com/emar27181/my-homepage-project-Resume/f669026784873aaa07dae876dbda8da9e30f700a/src/assets/projects/way-point-map.jpg",
       "technologies": [],
       "icon": "flag",
-      "appIcon": "way-point-map.png"
+      "appIcon": "way-point-map.png",
+      "ja": {
+        "title": "Way Point Map",
+        "description": "ゴルフ練習場の料金などを地図で比較。",
+        "summary": "ゴルフ練習場の料金などを地図で比較。"
+      },
+      "summary": "Compare golf practice facilities on a map."
     }
   ]
 }
