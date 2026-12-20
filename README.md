@@ -8,6 +8,7 @@
 
 <a href="https://emar27181-portfolio.netlify.app/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-333333?style=flat-square&logo=firefoxbrowser&logoColor=white" /></a>
 <a href="https://emar27181-gallery-portfolio.netlify.app/"><img alt="Gallery" src="https://img.shields.io/badge/Gallery-333333?style=flat-square&logo=googlephotos&logoColor=white" /></a>
+<a href="https://x.com/emar27181"><img alt="X (Twitter) @emar27181" src="https://img.shields.io/badge/-@emar27181-333333?style=flat-square&amp;logo=x&amp;logoColor=white" /></a>
 
 </div>
 
