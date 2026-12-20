@@ -1,0 +1,186 @@
+{
+  "sourceRevision": "ea56ffe3c89b883c6d7d21e197b8e439ebd29812",
+  "clockUrl": "https://window-brain.netlify.app/",
+  "apps": [
+    {
+      "id": "hit-flow",
+      "label": "Hit Flow",
+      "icon": "hit-flow.svg",
+      "url": "https://develop.hit-flow.pages.dev/",
+      "row": 0,
+      "col": 2,
+      "bg": "#101218"
+    },
+    {
+      "id": "md2d",
+      "label": "MD2D",
+      "icon": "md2d.svg",
+      "url": "https://md2d.pages.dev/ja/",
+      "row": 0,
+      "col": 3,
+      "bg": "#101218"
+    },
+    {
+      "id": "flex-rail",
+      "label": "Flex Railway…",
+      "icon": "flex-rail.png",
+      "url": "https://flex-railway-map.netlify.app/",
+      "row": 1,
+      "col": 2,
+      "bg": "#fff"
+    },
+    {
+      "id": "memorio",
+      "label": "Memorio",
+      "icon": "memorio.png",
+      "url": "https://memorio3.netlify.app/",
+      "row": 1,
+      "col": 3,
+      "bg": "#000"
+    },
+    {
+      "id": "takus",
+      "label": "TAKUS",
+      "icon": "takus.png",
+      "url": "https://waste-tax.netlify.app/",
+      "row": 2,
+      "col": 0,
+      "bg": "#101218"
+    },
+    {
+      "id": "portfolio",
+      "label": "emar27181 P…",
+      "icon": "portfolio.png",
+      "url": "https://emar27181-portfolio.netlify.app/",
+      "row": 2,
+      "col": 1,
+      "bg": "#fff"
+    },
+    {
+      "id": "gallery",
+      "label": "emar27181 G…",
+      "icon": "gallery-sign.png",
+      "url": "https://emar27181-gallery-portfolio.netlify.app/",
+      "row": 2,
+      "col": 2,
+      "bg": "#fff"
+    },
+    {
+      "id": "music-atlas",
+      "label": "Music Atlas",
+      "icon": "music-atlas.png",
+      "url": "https://music-atlas.netlify.app/",
+      "row": 2,
+      "col": 3,
+      "bg": "#101218"
+    },
+    {
+      "id": "valo-map",
+      "label": "VALORANT P…",
+      "icon": "valo-map.png",
+      "url": "https://valorant-point-viewer.netlify.app/",
+      "row": 3,
+      "col": 0,
+      "bg": "#101218"
+    },
+    {
+      "id": "throw-flow-darts",
+      "label": "ThrowFlowDa…",
+      "icon": "throw-flow-darts.png",
+      "url": "https://throw-frow-darts.netlify.app/",
+      "row": 3,
+      "col": 1,
+      "bg": "#101218"
+    },
+    {
+      "id": "smoke-map",
+      "label": "Smoke Map",
+      "icon": "smoke-map-cigarette.svg",
+      "url": "https://smoke-map.netlify.app/",
+      "row": 3,
+      "col": 2,
+      "bg": "#242424"
+    },
+    {
+      "id": "mahjong",
+      "label": "麻雀役ビジュア…",
+      "icon": "mahjong-yaku-visualizer.svg",
+      "url": "https://mahjong-yaku-visualizer.netlify.app/",
+      "row": 3,
+      "col": 3,
+      "bg": "#101218"
+    },
+    {
+      "id": "pad-atras",
+      "label": "Pad Atlas",
+      "icon": "pad-atras.svg",
+      "url": "https://pad-atras.netlify.app/",
+      "row": 4,
+      "col": 0,
+      "bg": "#101218"
+    },
+    {
+      "id": "game-portfolio",
+      "label": "ゲーム用ポート…",
+      "icon": "game-portfolio.svg",
+      "url": "https://nodoame27181.netlify.app/",
+      "row": 4,
+      "col": 1,
+      "bg": "#101218"
+    },
+    {
+      "id": "window-brain",
+      "label": "Window Brain",
+      "icon": "window-brain.svg",
+      "url": "https://window-brain.netlify.app/",
+      "row": 4,
+      "col": 2,
+      "bg": "#101218"
+    },
+    {
+      "id": "ema-archive",
+      "label": "江馬一族",
+      "icon": "crest.svg",
+      "url": "https://develop--sandbox-hub.netlify.app/sandbox/ema-archive-compare/",
+      "row": 4,
+      "col": 3,
+      "bg": "#000"
+    },
+    {
+      "id": "browser",
+      "label": "ブラウザ",
+      "icon": "browser.svg",
+      "url": "https://develop--sandbox-hub.netlify.app/sandbox/web-os/browser/",
+      "row": 5,
+      "col": 0,
+      "bg": "#168bd2"
+    },
+    {
+      "id": "chirp",
+      "label": "Chirp",
+      "icon": "chirp.svg",
+      "url": "https://develop--sandbox-hub.netlify.app/sandbox/web-os/social/",
+      "row": 5,
+      "col": 1,
+      "bg": "#138aca"
+    },
+    {
+      "id": "photos",
+      "label": "写真",
+      "icon": "photos.svg",
+      "url": "https://develop--sandbox-hub.netlify.app/sandbox/web-os/photos/",
+      "row": 5,
+      "col": 2,
+      "bg": "#fff"
+    },
+    {
+      "id": "settings",
+      "label": "設定",
+      "icon": "settings.svg",
+      "url": "https://develop--sandbox-hub.netlify.app/sandbox/web-os/#settings",
+      "row": 5,
+      "col": 3,
+      "bg": "#8c8d92"
+    }
+  ]
+}
