@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-19",
+  "asOf": "2026-12-20",
   "months": [
     {
       "month": "2026-01",
@@ -8,7 +8,13 @@
       "total": 22,
       "activeDays": 6,
       "partial": false,
-      "breakdown": null
+      "breakdown": {
+        "commits": 2,
+        "prs": 2,
+        "issues": 0,
+        "reviews": 0,
+        "other": 18
+      }
     },
     {
       "month": "2026-02",
@@ -17,7 +23,13 @@
       "total": 15,
       "activeDays": 6,
       "partial": false,
-      "breakdown": null
+      "breakdown": {
+        "commits": 3,
+        "prs": 2,
+        "issues": 1,
+        "reviews": 0,
+        "other": 9
+      }
     },
     {
       "month": "2026-03",
@@ -26,7 +38,13 @@
       "total": 4,
       "activeDays": 2,
       "partial": false,
-      "breakdown": null
+      "breakdown": {
+        "commits": 0,
+        "prs": 0,
+        "issues": 0,
+        "reviews": 0,
+        "other": 4
+      }
     },
     {
       "month": "2026-04",
@@ -35,7 +53,13 @@
       "total": 0,
       "activeDays": 0,
       "partial": false,
-      "breakdown": null
+      "breakdown": {
+        "commits": 0,
+        "prs": 0,
+        "issues": 0,
+        "reviews": 0,
+        "other": 0
+      }
     },
     {
       "month": "2026-05",
@@ -44,7 +68,13 @@
       "total": 299,
       "activeDays": 19,
       "partial": false,
-      "breakdown": null
+      "breakdown": {
+        "commits": 68,
+        "prs": 0,
+        "issues": 0,
+        "reviews": 0,
+        "other": 231
+      }
     },
     {
       "month": "2026-06",
@@ -53,7 +83,13 @@
       "total": 233,
       "activeDays": 21,
       "partial": false,
-      "breakdown": null
+      "breakdown": {
+        "commits": 69,
+        "prs": 0,
+        "issues": 0,
+        "reviews": 0,
+        "other": 164
+      }
     },
     {
       "month": "2026-07",
@@ -62,7 +98,13 @@
       "total": 483,
       "activeDays": 26,
       "partial": false,
-      "breakdown": null
+      "breakdown": {
+        "commits": 6,
+        "prs": 3,
+        "issues": 0,
+        "reviews": 0,
+        "other": 474
+      }
     },
     {
       "month": "2026-08",
@@ -71,7 +113,13 @@
       "total": 423,
       "activeDays": 25,
       "partial": false,
-      "breakdown": null
+      "breakdown": {
+        "commits": 7,
+        "prs": 0,
+        "issues": 0,
+        "reviews": 0,
+        "other": 416
+      }
     },
     {
       "month": "2026-09",
@@ -80,7 +128,13 @@
       "total": 694,
       "activeDays": 23,
       "partial": false,
-      "breakdown": null
+      "breakdown": {
+        "commits": 24,
+        "prs": 24,
+        "issues": 0,
+        "reviews": 0,
+        "other": 646
+      }
     },
     {
       "month": "2026-10",
@@ -89,7 +143,13 @@
       "total": 3638,
       "activeDays": 31,
       "partial": false,
-      "breakdown": null
+      "breakdown": {
+        "commits": 208,
+        "prs": 32,
+        "issues": 1,
+        "reviews": 0,
+        "other": 3397
+      }
     },
     {
       "month": "2026-11",
@@ -98,16 +158,28 @@
       "total": 3137,
       "activeDays": 30,
       "partial": false,
-      "breakdown": null
+      "breakdown": {
+        "commits": 8,
+        "prs": 1,
+        "issues": 0,
+        "reviews": 0,
+        "other": 3128
+      }
     },
     {
       "month": "2026-12",
       "start": "2026-12-01",
-      "end": "2026-12-19",
-      "total": 1770,
-      "activeDays": 17,
+      "end": "2026-12-20",
+      "total": 1779,
+      "activeDays": 18,
       "partial": true,
-      "breakdown": null
+      "breakdown": {
+        "commits": 40,
+        "prs": 3,
+        "issues": 0,
+        "reviews": 0,
+        "other": 1736
+      }
     }
   ]
 }
