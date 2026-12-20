@@ -7,7 +7,9 @@ function linkAtom(p){return `<a href="${escapeHtml(p.url)}">Open project</a>`}
 
 function stackAtom(p){return p.technologies.length?`<sub>${p.technologies.map(escapeHtml).join(" · ")}</sub>\n\n`:""}
 
-function projectCard(p){return `<details>\n  <summary><strong>${escapeHtml(p.title)}</strong></summary>\n\n  <p align="center">${imageAtom(p)}</p>\n\n  ${escapeHtml(p.description)}\n\n  ${stackAtom(p)}${linkAtom(p)}\n\n</details>`}
+function iconAtom(p){if(!/^[a-z0-9-]+$/.test(p.icon??""))throw Error("Invalid project icon");return `<img src="./assets/project-icons/${escapeHtml(p.icon)}.svg" width="18" height="18" alt="" />`}
+
+function projectCard(p){return `<details>\n  <summary>${iconAtom(p)}&nbsp; <strong>${escapeHtml(p.title)}</strong></summary>\n\n  <p align="center">${imageAtom(p)}</p>\n\n  ${escapeHtml(p.description)}\n\n  ${stackAtom(p)}${linkAtom(p)}\n\n</details>`}
 
 function projectSection(data){return `<!-- projects:start -->\n## Selected Works\n\n<sub>Expand a project to see its screenshot and details.</sub>\n\n${data.projects.filter(p=>p.collection==="featured").map(projectCard).join("\n\n")}\n\n### More projects\n\n${data.projects.filter(p=>p.collection!=="featured").map(projectCard).join("\n\n")}\n\n<!-- projects:end -->`}
 const data=JSON.parse(readFileSync(new URL("../data/projects.json",import.meta.url),"utf8"));

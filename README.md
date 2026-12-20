@@ -114,7 +114,7 @@
 <sub>Expand a project to see its screenshot and details.</sub>
 
 <details>
-  <summary><strong>Flex Railway Map</strong></summary>
+  <summary><img src="./assets/project-icons/train-front.svg" width="18" height="18" alt="" />&nbsp; <strong>Flex Railway Map</strong></summary>
 
   <p align="center"><a href="https://flex-railway-map.netlify.app/"><img src="https://raw.githubusercontent.com/emar27181/my-homepage-project-Resume/f669026784873aaa07dae876dbda8da9e30f700a/src/assets/projects/flex-railway-map.jpg" alt="Flex Railway Map — portfolio screenshot" width="640" /></a></p>
 
@@ -127,7 +127,7 @@
 </details>
 
 <details>
-  <summary><strong>Hit Flow</strong></summary>
+  <summary><img src="./assets/project-icons/crosshair.svg" width="18" height="18" alt="" />&nbsp; <strong>Hit Flow</strong></summary>
 
   <p align="center"><a href="https://develop.hit-flow.pages.dev/"><img src="https://raw.githubusercontent.com/emar27181/my-homepage-project-Resume/f669026784873aaa07dae876dbda8da9e30f700a/src/assets/projects/hit-flow.jpg" alt="Hit Flow — portfolio screenshot" width="640" /></a></p>
 
@@ -140,7 +140,7 @@
 </details>
 
 <details>
-  <summary><strong>MD2D</strong></summary>
+  <summary><img src="./assets/project-icons/presentation.svg" width="18" height="18" alt="" />&nbsp; <strong>MD2D</strong></summary>
 
   <p align="center"><a href="https://md2d.pages.dev/"><img src="https://raw.githubusercontent.com/emar27181/my-homepage-project-Resume/f669026784873aaa07dae876dbda8da9e30f700a/src/assets/projects/md2d.jpg" alt="MD2D — portfolio screenshot" width="640" /></a></p>
 
@@ -151,7 +151,7 @@
 </details>
 
 <details>
-  <summary><strong>Gallery Portfolio</strong></summary>
+  <summary><img src="./assets/project-icons/images.svg" width="18" height="18" alt="" />&nbsp; <strong>Gallery Portfolio</strong></summary>
 
   <p align="center"><a href="https://emar27181-gallery-portfolio.netlify.app/"><img src="https://raw.githubusercontent.com/emar27181/my-homepage-project-Resume/f669026784873aaa07dae876dbda8da9e30f700a/src/assets/projects/gallery-portfolio.jpg" alt="Gallery Portfolio — portfolio screenshot" width="640" /></a></p>
 
@@ -162,7 +162,7 @@
 </details>
 
 <details>
-  <summary><strong>Memorio</strong></summary>
+  <summary><img src="./assets/project-icons/network.svg" width="18" height="18" alt="" />&nbsp; <strong>Memorio</strong></summary>
 
   <p align="center"><a href="https://memorio3.netlify.app/"><img src="https://raw.githubusercontent.com/emar27181/my-homepage-project-Resume/f669026784873aaa07dae876dbda8da9e30f700a/src/assets/projects/memorio.jpg" alt="Memorio — portfolio screenshot" width="640" /></a></p>
 
@@ -175,7 +175,7 @@
 </details>
 
 <details>
-  <summary><strong>Music Atlas</strong></summary>
+  <summary><img src="./assets/project-icons/audio-lines.svg" width="18" height="18" alt="" />&nbsp; <strong>Music Atlas</strong></summary>
 
   <p align="center"><a href="https://music-atlas.netlify.app/"><img src="https://raw.githubusercontent.com/emar27181/my-homepage-project-Resume/f669026784873aaa07dae876dbda8da9e30f700a/src/assets/projects/music-atlas.jpg" alt="Music Atlas — portfolio screenshot" width="640" /></a></p>
 
@@ -188,7 +188,7 @@
 </details>
 
 <details>
-  <summary><strong>Gaming Portfolio</strong></summary>
+  <summary><img src="./assets/project-icons/gamepad-2.svg" width="18" height="18" alt="" />&nbsp; <strong>Gaming Portfolio</strong></summary>
 
   <p align="center"><a href="https://nodoame27181.netlify.app/"><img src="https://raw.githubusercontent.com/emar27181/my-homepage-project-Resume/f669026784873aaa07dae876dbda8da9e30f700a/src/assets/projects/game-portfolio.jpg" alt="Gaming Portfolio — portfolio screenshot" width="640" /></a></p>
 
@@ -199,7 +199,7 @@
 </details>
 
 <details>
-  <summary><strong>Portfolio</strong></summary>
+  <summary><img src="./assets/project-icons/briefcase-business.svg" width="18" height="18" alt="" />&nbsp; <strong>Portfolio</strong></summary>
 
   <p align="center"><a href="https://emar27181-portfolio.netlify.app/"><img src="https://raw.githubusercontent.com/emar27181/my-homepage-project-Resume/f669026784873aaa07dae876dbda8da9e30f700a/src/assets/projects/portfolio.jpg" alt="Portfolio — portfolio screenshot" width="640" /></a></p>
 
@@ -212,7 +212,7 @@
 </details>
 
 <details>
-  <summary><strong>Smoke Atlas</strong></summary>
+  <summary><img src="./assets/project-icons/cigarette.svg" width="18" height="18" alt="" />&nbsp; <strong>Smoke Atlas</strong></summary>
 
   <p align="center"><a href="https://smoke-map.netlify.app/"><img src="https://raw.githubusercontent.com/emar27181/my-homepage-project-Resume/f669026784873aaa07dae876dbda8da9e30f700a/src/assets/projects/smoke-atlas.jpg" alt="Smoke Atlas — portfolio screenshot" width="640" /></a></p>
 
@@ -223,7 +223,7 @@
 </details>
 
 <details>
-  <summary><strong>VALORANT Point Viewer</strong></summary>
+  <summary><img src="./assets/project-icons/map.svg" width="18" height="18" alt="" />&nbsp; <strong>VALORANT Point Viewer</strong></summary>
 
   <p align="center"><a href="https://valorant-point-viewer.netlify.app/"><img src="https://raw.githubusercontent.com/emar27181/my-homepage-project-Resume/f669026784873aaa07dae876dbda8da9e30f700a/src/assets/projects/valorant-point-viewer.jpg" alt="VALORANT Point Viewer — portfolio screenshot" width="640" /></a></p>
 
@@ -234,7 +234,7 @@
 </details>
 
 <details>
-  <summary><strong>TAKUS</strong></summary>
+  <summary><img src="./assets/project-icons/wallet.svg" width="18" height="18" alt="" />&nbsp; <strong>TAKUS</strong></summary>
 
   <p align="center"><a href="https://waste-tax.netlify.app/onboarding"><img src="https://raw.githubusercontent.com/emar27181/my-homepage-project-Resume/f669026784873aaa07dae876dbda8da9e30f700a/src/assets/projects/takus.jpg" alt="TAKUS — portfolio screenshot" width="640" /></a></p>
 
@@ -245,7 +245,7 @@
 </details>
 
 <details>
-  <summary><strong>Window Brain</strong></summary>
+  <summary><img src="./assets/project-icons/layout-dashboard.svg" width="18" height="18" alt="" />&nbsp; <strong>Window Brain</strong></summary>
 
   <p align="center"><a href="https://window-brain.netlify.app/"><img src="https://raw.githubusercontent.com/emar27181/my-homepage-project-Resume/f669026784873aaa07dae876dbda8da9e30f700a/src/assets/projects/window-brain.jpg" alt="Window Brain — portfolio screenshot" width="640" /></a></p>
 
@@ -256,7 +256,7 @@
 </details>
 
 <details>
-  <summary><strong>PAD Atras (in development)</strong></summary>
+  <summary><img src="./assets/project-icons/puzzle.svg" width="18" height="18" alt="" />&nbsp; <strong>PAD Atras (in development)</strong></summary>
 
   <p align="center"><a href="https://pad-atras.netlify.app/"><img src="https://raw.githubusercontent.com/emar27181/my-homepage-project-Resume/f669026784873aaa07dae876dbda8da9e30f700a/src/assets/projects/pad-atras.jpg" alt="PAD Atras (in development) — portfolio screenshot" width="640" /></a></p>
 
@@ -267,7 +267,7 @@
 </details>
 
 <details>
-  <summary><strong>Hue &amp; Tone Recommendation App</strong></summary>
+  <summary><img src="./assets/project-icons/palette.svg" width="18" height="18" alt="" />&nbsp; <strong>Hue &amp; Tone Recommendation App</strong></summary>
 
   <p align="center"><a href="https://color-recommend.netlify.app/"><img src="https://raw.githubusercontent.com/emar27181/my-homepage-project-Resume/f669026784873aaa07dae876dbda8da9e30f700a/src/assets/projects/color-recommend.jpg" alt="Hue &amp; Tone Recommendation App — portfolio screenshot" width="640" /></a></p>
 
@@ -278,7 +278,7 @@
 </details>
 
 <details>
-  <summary><strong>ThrowFlowDarts</strong></summary>
+  <summary><img src="./assets/project-icons/target.svg" width="18" height="18" alt="" />&nbsp; <strong>ThrowFlowDarts</strong></summary>
 
   <p align="center"><a href="https://throw-frow-darts.netlify.app/"><img src="https://raw.githubusercontent.com/emar27181/my-homepage-project-Resume/f669026784873aaa07dae876dbda8da9e30f700a/src/assets/projects/throw-flow-darts.jpg" alt="ThrowFlowDarts — portfolio screenshot" width="640" /></a></p>
 
@@ -291,7 +291,7 @@
 ### More projects
 
 <details>
-  <summary><strong>LVME</strong></summary>
+  <summary><img src="./assets/project-icons/heart-pulse.svg" width="18" height="18" alt="" />&nbsp; <strong>LVME</strong></summary>
 
   <p align="center"><a href="https://lvme-app.netlify.app/"><img src="https://raw.githubusercontent.com/emar27181/my-homepage-project-Resume/f669026784873aaa07dae876dbda8da9e30f700a/src/assets/projects/lvme.jpg" alt="LVME — portfolio screenshot" width="640" /></a></p>
 
@@ -302,7 +302,7 @@
 </details>
 
 <details>
-  <summary><strong>Board Game Craft</strong></summary>
+  <summary><img src="./assets/project-icons/dice-5.svg" width="18" height="18" alt="" />&nbsp; <strong>Board Game Craft</strong></summary>
 
   <p align="center"><a href="https://board-game-craft.netlify.app/"><img src="https://raw.githubusercontent.com/emar27181/my-homepage-project-Resume/f669026784873aaa07dae876dbda8da9e30f700a/src/assets/projects/board-game-craft.jpg" alt="Board Game Craft — portfolio screenshot" width="640" /></a></p>
 
@@ -313,7 +313,7 @@
 </details>
 
 <details>
-  <summary><strong>Card Pocket (Demo)</strong></summary>
+  <summary><img src="./assets/project-icons/credit-card.svg" width="18" height="18" alt="" />&nbsp; <strong>Card Pocket (Demo)</strong></summary>
 
   <p align="center"><a href="https://card-pocket.netlify.app/"><img src="https://raw.githubusercontent.com/emar27181/my-homepage-project-Resume/f669026784873aaa07dae876dbda8da9e30f700a/src/assets/projects/card-pocket.jpg" alt="Card Pocket (Demo) — portfolio screenshot" width="640" /></a></p>
 
@@ -324,7 +324,7 @@
 </details>
 
 <details>
-  <summary><strong>Mahjong Yaku Visualizer</strong></summary>
+  <summary><img src="./assets/project-icons/grid-2x2.svg" width="18" height="18" alt="" />&nbsp; <strong>Mahjong Yaku Visualizer</strong></summary>
 
   <p align="center"><a href="https://mahjong-yaku-visualizer.netlify.app/"><img src="https://raw.githubusercontent.com/emar27181/my-homepage-project-Resume/f669026784873aaa07dae876dbda8da9e30f700a/src/assets/projects/mahjong-yaku-visualizer.jpg" alt="Mahjong Yaku Visualizer — portfolio screenshot" width="640" /></a></p>
 
@@ -335,7 +335,7 @@
 </details>
 
 <details>
-  <summary><strong>Way Point Map</strong></summary>
+  <summary><img src="./assets/project-icons/flag.svg" width="18" height="18" alt="" />&nbsp; <strong>Way Point Map</strong></summary>
 
   <p align="center"><a href="https://way-point-map.netlify.app/"><img src="https://raw.githubusercontent.com/emar27181/my-homepage-project-Resume/f669026784873aaa07dae876dbda8da9e30f700a/src/assets/projects/way-point-map.jpg" alt="Way Point Map — portfolio screenshot" width="640" /></a></p>
 
