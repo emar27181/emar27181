@@ -141,7 +141,7 @@
       "id": "ema-archive",
       "label": "江馬一族",
       "icon": "crest.svg",
-      "url": "https://develop--sandbox-hub.netlify.app/sandbox/ema-archive-compare/",
+      "url": "https://develop--sandbox-hub.netlify.app/sandbox/ema-archive/",
       "row": 4,
       "col": 3,
       "bg": "#000"

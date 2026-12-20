@@ -63,7 +63,7 @@ text(cd,(w//2,130),"09:58",54,serif=True)
 text(cd,(w//2,177),"SUN, DEC 20, 2026",17)
 paste_rounded(screen,clock,clock_box,36)
 d=ImageDraw.Draw(screen)
-text(d,(200,451),"Window Brain 時計",18)
+text(d,(200,451),"Window Brain 時計",18,shadow=False)
 # Dock uses the same wallpaper under its frosted plate.
 dock=(36,1098,648,177)
 dx,dy,dw,dh=dock
@@ -87,7 +87,7 @@ for a in DATA["apps"]:
     cx=CX[col]
     size=112
     paste_rounded(screen,icon_asset(a,size),(cx-size//2,cy-size//2,size,size),25)
-    if row!=5:text(ImageDraw.Draw(screen),(cx,cy+78),fit_label(a["label"]),18)
+    if row!=5:text(ImageDraw.Draw(screen),(cx,cy+78),fit_label(a["label"]),18,shadow=False)
 d=ImageDraw.Draw(screen)
 d.rounded_rectangle((301,1024,419,1080),radius=26,fill="#54545a")
 d.ellipse((320,1041,334,1055),outline="white",width=2)
@@ -97,45 +97,6 @@ d.rounded_rectangle((264,1282,456,1289),radius=4,fill="#222222")
 frame=Image.new("RGBA",(W,H),"#17191e")
 frame.paste(screen.convert("RGBA"),(0,0),mask((W,H),50))
 frame.save(OUT/"complete.png",optimize=True)
-def crop(name,box):
-    frame.crop(box).save(OUT/(name+".png"),optimize=True)
-def img(name,width,alt,url=None):
-    image=f'<img src="./assets/launcher-tiles/{name}.png" width="{width}" alt="{html.escape(alt,quote=True)}" />'
-    return f'<a href="{html.escape(url,quote=True)}">{image}</a>' if url else image
-def strip(name,start,end):
-    crop(name,(0,start,W,end))
-    return img(name,DISPLAY_WIDTH,"")
-rows=[strip("top",0,Y[0])]
-items={(a["row"],a["col"]):a for a in DATA["apps"]}
-for row in range(5):
-    parts=[]
-    for col in range(4):
-        name=f"r{row}c{col}"
-        crop(name,(X[col],Y[row],X[col+1],Y[row+1]))
-        a=items.get((row,col))
-        url=a["url"] if a else DATA["clockUrl"]
-        alt=a["label"] if a else "Window Brain clock"
-        width=(X[col+1]*DISPLAY_WIDTH//W)-(X[col]*DISPLAY_WIDTH//W)
-        parts.append(img(name,width,alt,url))
-    rows.append("".join(parts))
-rows.append(strip("search",Y[-1],1098))
-parts=[]
-for col in range(4):
-    a=items[(5,col)]
-    name=f"dock{col}"
-    crop(name,(X[col],1098,X[col+1],1275))
-    parts.append(img(name,(X[col+1]*DISPLAY_WIDTH//W)-(X[col]*DISPLAY_WIDTH//W),a["label"],a["url"]))
-rows.append("".join(parts))
-rows.append(strip("bottom",1275,H))
-section='<!-- launcher:start -->\n<p align="center">'+ "<br />".join(rows)+'</p>\n<p align="center"><sub>Tap an app icon to open the project directly. Static preview.</sub></p>\n<!-- launcher:end -->'
-readme=ROOT/"README.md"
-old=readme.read_text(encoding="utf-8")
-if "<!-- launcher:start -->" in old:
-    new=re.sub(r"<!-- launcher:start -->[\s\S]*?<!-- launcher:end -->",lambda _:section,old,count=1)
-else:
-    start=old.index("## Projects\n")+len("## Projects\n")
-    end=old.index("## Tech Stack",start)
-    new=old[:start]+"\n"+section+"\n\n"+old[end:]
-readme.write_text(new,encoding="utf-8")
-assert len(DATA["apps"])==20 and len(list(OUT.glob("*.png")))==28
-print("Rendered 24 clickable tile regions and 3 frame strips.")
+# A single image prevents GitHub Mobile from inserting seams between rows.
+# README links and confirmation pages are generated separately from the image.
+print("Rendered continuous phone preview without label shadows.")
