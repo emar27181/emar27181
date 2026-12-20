@@ -10,6 +10,7 @@ OUT=ROOT/"assets/launcher-tiles"
 OUT.mkdir(parents=True,exist_ok=True)
 DATA=json.loads((ROOT/"data/launcher-preview.json").read_text())
 W,H=720,1312
+DISPLAY_WIDTH=320
 X=[0,193,355,517,720]
 Y=[130,306,482,658,834,1010]
 CX=[117,274,436,602]
@@ -89,7 +90,9 @@ for a in DATA["apps"]:
     if row!=5:text(ImageDraw.Draw(screen),(cx,cy+78),fit_label(a["label"]),18)
 d=ImageDraw.Draw(screen)
 d.rounded_rectangle((301,1024,419,1080),radius=26,fill="#54545a")
-text(d,(360,1051),"⌕ 検索",19)
+d.ellipse((320,1041,334,1055),outline="white",width=2)
+d.line((332,1053,338,1059),fill="white",width=2)
+text(d,(374,1051),"検索",19)
 d.rounded_rectangle((264,1282,456,1289),radius=4,fill="#222222")
 frame=Image.new("RGBA",(W,H),"#17191e")
 frame.paste(screen.convert("RGBA"),(0,0),mask((W,H),50))
@@ -101,7 +104,7 @@ def img(name,width,alt,url=None):
     return f'<a href="{html.escape(url,quote=True)}">{image}</a>' if url else image
 def strip(name,start,end):
     crop(name,(0,start,W,end))
-    return img(name,360,"")
+    return img(name,DISPLAY_WIDTH,"")
 rows=[strip("top",0,Y[0])]
 items={(a["row"],a["col"]):a for a in DATA["apps"]}
 for row in range(5):
@@ -112,7 +115,7 @@ for row in range(5):
         a=items.get((row,col))
         url=a["url"] if a else DATA["clockUrl"]
         alt=a["label"] if a else "Window Brain clock"
-        width=(X[col+1]//2)-(X[col]//2)
+        width=(X[col+1]*DISPLAY_WIDTH//W)-(X[col]*DISPLAY_WIDTH//W)
         parts.append(img(name,width,alt,url))
     rows.append("".join(parts))
 rows.append(strip("search",Y[-1],1098))
@@ -121,7 +124,7 @@ for col in range(4):
     a=items[(5,col)]
     name=f"dock{col}"
     crop(name,(X[col],1098,X[col+1],1275))
-    parts.append(img(name,(X[col+1]//2)-(X[col]//2),a["label"],a["url"]))
+    parts.append(img(name,(X[col+1]*DISPLAY_WIDTH//W)-(X[col]*DISPLAY_WIDTH//W),a["label"],a["url"]))
 rows.append("".join(parts))
 rows.append(strip("bottom",1275,H))
 section='<!-- launcher:start -->\n<p align="center">'+ "<br />".join(rows)+'</p>\n<p align="center"><sub>Tap an app icon to open the project directly. Static preview.</sub></p>\n<!-- launcher:end -->'
