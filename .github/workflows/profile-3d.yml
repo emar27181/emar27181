@@ -60,7 +60,14 @@ jobs:
               out.parent.mkdir(exist_ok=True)
               out.write_text(''.join(p))
           PY
-      - name: Commit generated SVG only when changed
+      - name: Generate monthly contribution chart
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PROFILE_USER: ${{ github.repository_owner }}
+        run: |
+          node --test scripts/activity-model.test.mjs
+          node scripts/profile-activity.mjs /tmp/calendar.json
+      - name: Commit generated activity assets only when changed
         run: |
           git config user.name github-actions
           git config user.email github-actions@github.com

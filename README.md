@@ -14,11 +14,11 @@
 ## WebOS
 
 <p align="center">
-  <a href="https://develop--sandbox-hub.netlify.app/sandbox/web-os/"><img src="./assets/webos-iphone.svg" alt="WebOS — iPhone-style preview of public projects" width="300" /></a>
+  <a href="https://develop--sandbox-hub.netlify.app/sandbox/web-os/"><img src="./assets/webos-iphone.svg" alt="WebOS — iPhone-style preview of public projects" width="220" /></a>
 </p>
 
 <p align="center">
-  <a href="https://develop--sandbox-hub.netlify.app/sandbox/web-os/">Open WebOS (development preview)</a> · <a href="https://emar27181-portfolio.netlify.app/">Portfolio</a><br />
+  <a href="https://develop--sandbox-hub.netlify.app/sandbox/web-os/">Open WebOS (development preview)</a><br />
   <sub>Static illustration · Click to open the launcher · Development deployment may be unavailable.</sub>
 </p>
 
@@ -26,8 +26,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-green.svg" />
-    <img alt="3D GitHub contributions" src="./profile-3d-contrib/profile-green.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/monthly-dark.svg" />
+    <img alt="Monthly GitHub contributions, with category breakdown when available" src="./profile-3d-contrib/monthly-light.svg" width="100%" />
   </picture>
 </p>
 
@@ -37,6 +37,18 @@
     <img alt="GitHub contribution calendar" src="./profile-3d-contrib/calendar-light.svg" width="100%" />
   </picture>
 </p>
+
+<details>
+  <summary>3D contribution view</summary>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-green.svg" />
+    <img alt="3D GitHub contributions" src="./profile-3d-contrib/profile-green.svg" width="100%" />
+  </picture>
+</p>
+
+</details>
 
 ## Tech Stack
 
