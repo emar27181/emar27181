@@ -1,13 +1,6 @@
 name: Render profile phone preview
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - assets/launcher-source/**
-      - data/launcher-preview.json
-      - scripts/render-phone-preview.py
-      - .github/workflows/profile-phone-preview.yml
 permissions:
   contents: write
 concurrency:

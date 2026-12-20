@@ -7,7 +7,7 @@ function linkAtom(p){return `<a href="${escapeHtml(p.url)}">Open project</a>`}
 
 function stackAtom(p){return p.technologies.length?`<sub>${p.technologies.map(escapeHtml).join(" · ")}</sub>\n\n`:""}
 
-function iconAtom(p){if(!/^[a-z0-9-]+$/.test(p.icon??""))throw Error("Invalid project icon");return `<img src="./assets/project-icons/${escapeHtml(p.icon)}.svg" width="18" height="18" alt="" />`}
+function iconAtom(p){if(!/^[a-z0-9-]+\.(png|svg)$/.test(p.appIcon??""))throw Error("Invalid app icon");return `<img src="./assets/launcher-source/${escapeHtml(p.appIcon)}" width="28" height="28" alt="" />`}
 
 function projectCard(p){return `<details>\n  <summary>${iconAtom(p)}&nbsp; <strong>${escapeHtml(p.title)}</strong></summary>\n\n  <p align="center">${imageAtom(p)}</p>\n\n  ${escapeHtml(p.description)}\n\n  ${stackAtom(p)}${linkAtom(p)}\n\n</details>`}
 

@@ -14,7 +14,8 @@
         "TypeScript",
         "Leaflet"
       ],
-      "icon": "train-front"
+      "icon": "train-front",
+      "appIcon": "flex-rail.png"
     },
     {
       "id": "hit-flow",
@@ -29,7 +30,8 @@
         "Three.js",
         "Rapier"
       ],
-      "icon": "crosshair"
+      "icon": "crosshair",
+      "appIcon": "hit-flow.svg"
     },
     {
       "id": "md2d",
@@ -39,7 +41,8 @@
       "collection": "featured",
       "image": "https://raw.githubusercontent.com/emar27181/my-homepage-project-Resume/f669026784873aaa07dae876dbda8da9e30f700a/src/assets/projects/md2d.jpg",
       "technologies": [],
-      "icon": "presentation"
+      "icon": "presentation",
+      "appIcon": "md2d.svg"
     },
     {
       "id": "gallery-portfolio",
@@ -49,7 +52,8 @@
       "collection": "featured",
       "image": "https://raw.githubusercontent.com/emar27181/my-homepage-project-Resume/f669026784873aaa07dae876dbda8da9e30f700a/src/assets/projects/gallery-portfolio.jpg",
       "technologies": [],
-      "icon": "images"
+      "icon": "images",
+      "appIcon": "gallery-sign.png"
     },
     {
       "id": "memorio",
@@ -64,7 +68,8 @@
         "Three.js",
         "Cytoscape.js"
       ],
-      "icon": "network"
+      "icon": "network",
+      "appIcon": "memorio.png"
     },
     {
       "id": "music-atlas",
@@ -80,7 +85,8 @@
         "DynamoDB",
         "Terraform"
       ],
-      "icon": "audio-lines"
+      "icon": "audio-lines",
+      "appIcon": "music-atlas.png"
     },
     {
       "id": "game-portfolio",
@@ -90,7 +96,8 @@
       "collection": "featured",
       "image": "https://raw.githubusercontent.com/emar27181/my-homepage-project-Resume/f669026784873aaa07dae876dbda8da9e30f700a/src/assets/projects/game-portfolio.jpg",
       "technologies": [],
-      "icon": "gamepad-2"
+      "icon": "gamepad-2",
+      "appIcon": "game-portfolio.svg"
     },
     {
       "id": "portfolio",
@@ -103,7 +110,8 @@
         "Astro",
         "Tailwind CSS"
       ],
-      "icon": "briefcase-business"
+      "icon": "briefcase-business",
+      "appIcon": "portfolio.png"
     },
     {
       "id": "smoke-atlas",
@@ -113,7 +121,8 @@
       "collection": "featured",
       "image": "https://raw.githubusercontent.com/emar27181/my-homepage-project-Resume/f669026784873aaa07dae876dbda8da9e30f700a/src/assets/projects/smoke-atlas.jpg",
       "technologies": [],
-      "icon": "cigarette"
+      "icon": "cigarette",
+      "appIcon": "smoke-map-cigarette.svg"
     },
     {
       "id": "valorant-point-viewer",
@@ -123,7 +132,8 @@
       "collection": "featured",
       "image": "https://raw.githubusercontent.com/emar27181/my-homepage-project-Resume/f669026784873aaa07dae876dbda8da9e30f700a/src/assets/projects/valorant-point-viewer.jpg",
       "technologies": [],
-      "icon": "map"
+      "icon": "map",
+      "appIcon": "valo-map.png"
     },
     {
       "id": "takus",
@@ -133,7 +143,8 @@
       "collection": "featured",
       "image": "https://raw.githubusercontent.com/emar27181/my-homepage-project-Resume/f669026784873aaa07dae876dbda8da9e30f700a/src/assets/projects/takus.jpg",
       "technologies": [],
-      "icon": "wallet"
+      "icon": "wallet",
+      "appIcon": "takus.png"
     },
     {
       "id": "window-brain",
@@ -143,7 +154,8 @@
       "collection": "featured",
       "image": "https://raw.githubusercontent.com/emar27181/my-homepage-project-Resume/f669026784873aaa07dae876dbda8da9e30f700a/src/assets/projects/window-brain.jpg",
       "technologies": [],
-      "icon": "layout-dashboard"
+      "icon": "layout-dashboard",
+      "appIcon": "window-brain.svg"
     },
     {
       "id": "pad-atras",
@@ -153,7 +165,8 @@
       "collection": "featured",
       "image": "https://raw.githubusercontent.com/emar27181/my-homepage-project-Resume/f669026784873aaa07dae876dbda8da9e30f700a/src/assets/projects/pad-atras.jpg",
       "technologies": [],
-      "icon": "puzzle"
+      "icon": "puzzle",
+      "appIcon": "pad-atras.svg"
     },
     {
       "id": "color-recommend",
@@ -163,7 +176,8 @@
       "collection": "featured",
       "image": "https://raw.githubusercontent.com/emar27181/my-homepage-project-Resume/f669026784873aaa07dae876dbda8da9e30f700a/src/assets/projects/color-recommend.jpg",
       "technologies": [],
-      "icon": "palette"
+      "icon": "palette",
+      "appIcon": "color-recommend.svg"
     },
     {
       "id": "throw-flow-darts",
@@ -173,7 +187,8 @@
       "collection": "featured",
       "image": "https://raw.githubusercontent.com/emar27181/my-homepage-project-Resume/f669026784873aaa07dae876dbda8da9e30f700a/src/assets/projects/throw-flow-darts.jpg",
       "technologies": [],
-      "icon": "target"
+      "icon": "target",
+      "appIcon": "throw-flow-darts.png"
     },
     {
       "id": "lvme",
@@ -183,7 +198,8 @@
       "collection": "more",
       "image": "https://raw.githubusercontent.com/emar27181/my-homepage-project-Resume/f669026784873aaa07dae876dbda8da9e30f700a/src/assets/projects/lvme.jpg",
       "technologies": [],
-      "icon": "heart-pulse"
+      "icon": "heart-pulse",
+      "appIcon": "lvme.png"
     },
     {
       "id": "board-game-craft",
@@ -193,7 +209,8 @@
       "collection": "more",
       "image": "https://raw.githubusercontent.com/emar27181/my-homepage-project-Resume/f669026784873aaa07dae876dbda8da9e30f700a/src/assets/projects/board-game-craft.jpg",
       "technologies": [],
-      "icon": "dice-5"
+      "icon": "dice-5",
+      "appIcon": "board-game-craft.png"
     },
     {
       "id": "card-pocket",
@@ -203,7 +220,8 @@
       "collection": "more",
       "image": "https://raw.githubusercontent.com/emar27181/my-homepage-project-Resume/f669026784873aaa07dae876dbda8da9e30f700a/src/assets/projects/card-pocket.jpg",
       "technologies": [],
-      "icon": "credit-card"
+      "icon": "credit-card",
+      "appIcon": "card-pocket.svg"
     },
     {
       "id": "mahjong-yaku-visualizer",
@@ -213,7 +231,8 @@
       "collection": "more",
       "image": "https://raw.githubusercontent.com/emar27181/my-homepage-project-Resume/f669026784873aaa07dae876dbda8da9e30f700a/src/assets/projects/mahjong-yaku-visualizer.jpg",
       "technologies": [],
-      "icon": "grid-2x2"
+      "icon": "grid-2x2",
+      "appIcon": "mahjong-yaku-visualizer.svg"
     },
     {
       "id": "way-point-map",
@@ -223,7 +242,8 @@
       "collection": "more",
       "image": "https://raw.githubusercontent.com/emar27181/my-homepage-project-Resume/f669026784873aaa07dae876dbda8da9e30f700a/src/assets/projects/way-point-map.jpg",
       "technologies": [],
-      "icon": "flag"
+      "icon": "flag",
+      "appIcon": "way-point-map.png"
     }
   ]
 }
