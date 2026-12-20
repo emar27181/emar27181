@@ -1,0 +1,209 @@
+{
+  "source": "https://github.com/emar27181/my-homepage-project-Resume/blob/f669026784873aaa07dae876dbda8da9e30f700a/src/data/projects.json",
+  "projects": [
+    {
+      "id": "flex-railway-map",
+      "title": "Flex Railway Map",
+      "description": "A customizable railway map website that allows users to create and display flexible rail network visualizations.",
+      "url": "https://flex-railway-map.netlify.app/",
+      "collection": "featured",
+      "image": "https://raw.githubusercontent.com/emar27181/my-homepage-project-Resume/f669026784873aaa07dae876dbda8da9e30f700a/src/assets/projects/flex-railway-map.jpg",
+      "technologies": [
+        "Astro",
+        "React",
+        "TypeScript",
+        "Leaflet"
+      ]
+    },
+    {
+      "id": "hit-flow",
+      "title": "Hit Flow",
+      "description": "Browser-based FPS and minigames.",
+      "url": "https://develop.hit-flow.pages.dev/",
+      "collection": "featured",
+      "image": "https://raw.githubusercontent.com/emar27181/my-homepage-project-Resume/f669026784873aaa07dae876dbda8da9e30f700a/src/assets/projects/hit-flow.jpg",
+      "technologies": [
+        "React",
+        "TypeScript",
+        "Three.js",
+        "Rapier"
+      ]
+    },
+    {
+      "id": "md2d",
+      "title": "MD2D",
+      "description": "Create slides from Markdown and export to PPTX and other formats.",
+      "url": "https://md2d.pages.dev/",
+      "collection": "featured",
+      "image": "https://raw.githubusercontent.com/emar27181/my-homepage-project-Resume/f669026784873aaa07dae876dbda8da9e30f700a/src/assets/projects/md2d.jpg",
+      "technologies": []
+    },
+    {
+      "id": "gallery-portfolio",
+      "title": "Gallery Portfolio",
+      "description": "Displaying illustrations and videos I created in a grid layout.",
+      "url": "https://emar27181-gallery-portfolio.netlify.app/",
+      "collection": "featured",
+      "image": "https://raw.githubusercontent.com/emar27181/my-homepage-project-Resume/f669026784873aaa07dae876dbda8da9e30f700a/src/assets/projects/gallery-portfolio.jpg",
+      "technologies": []
+    },
+    {
+      "id": "memorio",
+      "title": "Memorio",
+      "description": "Explore connections between memories and knowledge.",
+      "url": "https://memorio3.netlify.app/",
+      "collection": "featured",
+      "image": "https://raw.githubusercontent.com/emar27181/my-homepage-project-Resume/f669026784873aaa07dae876dbda8da9e30f700a/src/assets/projects/memorio.jpg",
+      "technologies": [
+        "React",
+        "TypeScript",
+        "Three.js",
+        "Cytoscape.js"
+      ]
+    },
+    {
+      "id": "music-atlas",
+      "title": "Music Atlas",
+      "description": "A site that summarizes statistics about the music I listen to, including analysis of which songs suit karaoke and statistical plots of my listening distribution.",
+      "url": "https://music-atlas.netlify.app/",
+      "collection": "featured",
+      "image": "https://raw.githubusercontent.com/emar27181/my-homepage-project-Resume/f669026784873aaa07dae876dbda8da9e30f700a/src/assets/projects/music-atlas.jpg",
+      "technologies": [
+        "TypeScript",
+        "Node.js",
+        "AWS",
+        "DynamoDB",
+        "Terraform"
+      ]
+    },
+    {
+      "id": "game-portfolio",
+      "title": "Gaming Portfolio",
+      "description": "A portfolio site summarizing information about my gaming accounts and play achievements.",
+      "url": "https://nodoame27181.netlify.app/",
+      "collection": "featured",
+      "image": "https://raw.githubusercontent.com/emar27181/my-homepage-project-Resume/f669026784873aaa07dae876dbda8da9e30f700a/src/assets/projects/game-portfolio.jpg",
+      "technologies": []
+    },
+    {
+      "id": "portfolio",
+      "title": "Portfolio",
+      "description": "A portfolio site summarizing my career and achievements.",
+      "url": "https://emar27181-portfolio.netlify.app/",
+      "collection": "featured",
+      "image": "https://raw.githubusercontent.com/emar27181/my-homepage-project-Resume/f669026784873aaa07dae876dbda8da9e30f700a/src/assets/projects/portfolio.jpg",
+      "technologies": [
+        "Astro",
+        "Tailwind CSS"
+      ]
+    },
+    {
+      "id": "smoke-atlas",
+      "title": "Smoke Atlas",
+      "description": "A map of designated smoking areas.",
+      "url": "https://smoke-map.netlify.app/",
+      "collection": "featured",
+      "image": "https://raw.githubusercontent.com/emar27181/my-homepage-project-Resume/f669026784873aaa07dae876dbda8da9e30f700a/src/assets/projects/smoke-atlas.jpg",
+      "technologies": []
+    },
+    {
+      "id": "valorant-point-viewer",
+      "title": "VALORANT Point Viewer",
+      "description": "A website where you can check fixed-point videos of each VALORANT map on the map. Created as a tool for players to understand maps and develop strategies.",
+      "url": "https://valorant-point-viewer.netlify.app/",
+      "collection": "featured",
+      "image": "https://raw.githubusercontent.com/emar27181/my-homepage-project-Resume/f669026784873aaa07dae876dbda8da9e30f700a/src/assets/projects/valorant-point-viewer.jpg",
+      "technologies": []
+    },
+    {
+      "id": "takus",
+      "title": "TAKUS",
+      "description": "A site rebuilt from a project I created during training, reworked so that it can be used in everyday life.",
+      "url": "https://waste-tax.netlify.app/onboarding",
+      "collection": "featured",
+      "image": "https://raw.githubusercontent.com/emar27181/my-homepage-project-Resume/f669026784873aaa07dae876dbda8da9e30f700a/src/assets/projects/takus.jpg",
+      "technologies": []
+    },
+    {
+      "id": "window-brain",
+      "title": "Window Brain",
+      "description": "A site that turns an unused monitor into a stylish dashboard, letting you arrange and customize widgets such as a clock, BGM, and weather.",
+      "url": "https://window-brain.netlify.app/",
+      "collection": "featured",
+      "image": "https://raw.githubusercontent.com/emar27181/my-homepage-project-Resume/f669026784873aaa07dae876dbda8da9e30f700a/src/assets/projects/window-brain.jpg",
+      "technologies": []
+    },
+    {
+      "id": "pad-atras",
+      "title": "PAD Atras (in development)",
+      "description": "An unofficial team-building tool based on owned monsters.",
+      "url": "https://pad-atras.netlify.app/",
+      "collection": "featured",
+      "image": "https://raw.githubusercontent.com/emar27181/my-homepage-project-Resume/f669026784873aaa07dae876dbda8da9e30f700a/src/assets/projects/pad-atras.jpg",
+      "technologies": []
+    },
+    {
+      "id": "color-recommend",
+      "title": "Hue & Tone Recommendation App",
+      "description": "A demo of my research on color recommendation for illustration.",
+      "url": "https://color-recommend.netlify.app/",
+      "collection": "featured",
+      "image": "https://raw.githubusercontent.com/emar27181/my-homepage-project-Resume/f669026784873aaa07dae876dbda8da9e30f700a/src/assets/projects/color-recommend.jpg",
+      "technologies": []
+    },
+    {
+      "id": "throw-flow-darts",
+      "title": "ThrowFlowDarts",
+      "description": "An app that turns otherwise dull at-home darts scorekeeping into a game-like experience through sound and design.",
+      "url": "https://throw-frow-darts.netlify.app/",
+      "collection": "featured",
+      "image": "https://raw.githubusercontent.com/emar27181/my-homepage-project-Resume/f669026784873aaa07dae876dbda8da9e30f700a/src/assets/projects/throw-flow-darts.jpg",
+      "technologies": []
+    },
+    {
+      "id": "lvme",
+      "title": "LVME",
+      "description": "Habit tracking and character progression.",
+      "url": "https://lvme-app.netlify.app/",
+      "collection": "more",
+      "image": "https://raw.githubusercontent.com/emar27181/my-homepage-project-Resume/f669026784873aaa07dae876dbda8da9e30f700a/src/assets/projects/lvme.jpg",
+      "technologies": []
+    },
+    {
+      "id": "board-game-craft",
+      "title": "Board Game Craft",
+      "description": "Create and play board games in the browser.",
+      "url": "https://board-game-craft.netlify.app/",
+      "collection": "more",
+      "image": "https://raw.githubusercontent.com/emar27181/my-homepage-project-Resume/f669026784873aaa07dae876dbda8da9e30f700a/src/assets/projects/board-game-craft.jpg",
+      "technologies": []
+    },
+    {
+      "id": "card-pocket",
+      "title": "Card Pocket (Demo)",
+      "description": "Manage membership cards digitally. A work-in-progress demo.",
+      "url": "https://card-pocket.netlify.app/",
+      "collection": "more",
+      "image": "https://raw.githubusercontent.com/emar27181/my-homepage-project-Resume/f669026784873aaa07dae876dbda8da9e30f700a/src/assets/projects/card-pocket.jpg",
+      "technologies": []
+    },
+    {
+      "id": "mahjong-yaku-visualizer",
+      "title": "Mahjong Yaku Visualizer",
+      "description": "A website for visually checking mahjong winning hands.",
+      "url": "https://mahjong-yaku-visualizer.netlify.app/",
+      "collection": "more",
+      "image": "https://raw.githubusercontent.com/emar27181/my-homepage-project-Resume/f669026784873aaa07dae876dbda8da9e30f700a/src/assets/projects/mahjong-yaku-visualizer.jpg",
+      "technologies": []
+    },
+    {
+      "id": "way-point-map",
+      "title": "Way Point Map",
+      "description": "Compare golf practice facilities on a map.",
+      "url": "https://way-point-map.netlify.app/",
+      "collection": "more",
+      "image": "https://raw.githubusercontent.com/emar27181/my-homepage-project-Resume/f669026784873aaa07dae876dbda8da9e30f700a/src/assets/projects/way-point-map.jpg",
+      "technologies": []
+    }
+  ]
+}

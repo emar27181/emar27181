@@ -21,7 +21,7 @@
 
 <p align="center">
   <a href="https://develop--sandbox-hub.netlify.app/sandbox/web-os/">Explore projects</a><br />
-  <sub>Static illustration · Click to open the launcher · Development deployment may be unavailable.</sub>
+  <sub>Project icons · Click to open the launcher · Development preview</sub>
 </p>
 
 ## Tech Stack
@@ -111,6 +111,245 @@
     <img alt="3D GitHub contributions" src="./profile-3d-contrib/profile-green.svg" width="100%" />
   </picture>
 </p>
+
+<!-- projects:start -->
+## Selected Works
+
+<sub>Expand a project to see its screenshot and details.</sub>
+
+<details>
+  <summary><strong>Flex Railway Map</strong></summary>
+
+  <p align="center"><a href="https://flex-railway-map.netlify.app/"><img src="https://raw.githubusercontent.com/emar27181/my-homepage-project-Resume/f669026784873aaa07dae876dbda8da9e30f700a/src/assets/projects/flex-railway-map.jpg" alt="Flex Railway Map — portfolio screenshot" width="640" /></a></p>
+
+  A customizable railway map website that allows users to create and display flexible rail network visualizations.
+
+  <sub>Astro · React · TypeScript · Leaflet</sub>
+
+<a href="https://flex-railway-map.netlify.app/">Open project</a>
+
+</details>
+
+<details>
+  <summary><strong>Hit Flow</strong></summary>
+
+  <p align="center"><a href="https://develop.hit-flow.pages.dev/"><img src="https://raw.githubusercontent.com/emar27181/my-homepage-project-Resume/f669026784873aaa07dae876dbda8da9e30f700a/src/assets/projects/hit-flow.jpg" alt="Hit Flow — portfolio screenshot" width="640" /></a></p>
+
+  Browser-based FPS and minigames.
+
+  <sub>React · TypeScript · Three.js · Rapier</sub>
+
+<a href="https://develop.hit-flow.pages.dev/">Open project</a>
+
+</details>
+
+<details>
+  <summary><strong>MD2D</strong></summary>
+
+  <p align="center"><a href="https://md2d.pages.dev/"><img src="https://raw.githubusercontent.com/emar27181/my-homepage-project-Resume/f669026784873aaa07dae876dbda8da9e30f700a/src/assets/projects/md2d.jpg" alt="MD2D — portfolio screenshot" width="640" /></a></p>
+
+  Create slides from Markdown and export to PPTX and other formats.
+
+  <a href="https://md2d.pages.dev/">Open project</a>
+
+</details>
+
+<details>
+  <summary><strong>Gallery Portfolio</strong></summary>
+
+  <p align="center"><a href="https://emar27181-gallery-portfolio.netlify.app/"><img src="https://raw.githubusercontent.com/emar27181/my-homepage-project-Resume/f669026784873aaa07dae876dbda8da9e30f700a/src/assets/projects/gallery-portfolio.jpg" alt="Gallery Portfolio — portfolio screenshot" width="640" /></a></p>
+
+  Displaying illustrations and videos I created in a grid layout.
+
+  <a href="https://emar27181-gallery-portfolio.netlify.app/">Open project</a>
+
+</details>
+
+<details>
+  <summary><strong>Memorio</strong></summary>
+
+  <p align="center"><a href="https://memorio3.netlify.app/"><img src="https://raw.githubusercontent.com/emar27181/my-homepage-project-Resume/f669026784873aaa07dae876dbda8da9e30f700a/src/assets/projects/memorio.jpg" alt="Memorio — portfolio screenshot" width="640" /></a></p>
+
+  Explore connections between memories and knowledge.
+
+  <sub>React · TypeScript · Three.js · Cytoscape.js</sub>
+
+<a href="https://memorio3.netlify.app/">Open project</a>
+
+</details>
+
+<details>
+  <summary><strong>Music Atlas</strong></summary>
+
+  <p align="center"><a href="https://music-atlas.netlify.app/"><img src="https://raw.githubusercontent.com/emar27181/my-homepage-project-Resume/f669026784873aaa07dae876dbda8da9e30f700a/src/assets/projects/music-atlas.jpg" alt="Music Atlas — portfolio screenshot" width="640" /></a></p>
+
+  A site that summarizes statistics about the music I listen to, including analysis of which songs suit karaoke and statistical plots of my listening distribution.
+
+  <sub>TypeScript · Node.js · AWS · DynamoDB · Terraform</sub>
+
+<a href="https://music-atlas.netlify.app/">Open project</a>
+
+</details>
+
+<details>
+  <summary><strong>Gaming Portfolio</strong></summary>
+
+  <p align="center"><a href="https://nodoame27181.netlify.app/"><img src="https://raw.githubusercontent.com/emar27181/my-homepage-project-Resume/f669026784873aaa07dae876dbda8da9e30f700a/src/assets/projects/game-portfolio.jpg" alt="Gaming Portfolio — portfolio screenshot" width="640" /></a></p>
+
+  A portfolio site summarizing information about my gaming accounts and play achievements.
+
+  <a href="https://nodoame27181.netlify.app/">Open project</a>
+
+</details>
+
+<details>
+  <summary><strong>Portfolio</strong></summary>
+
+  <p align="center"><a href="https://emar27181-portfolio.netlify.app/"><img src="https://raw.githubusercontent.com/emar27181/my-homepage-project-Resume/f669026784873aaa07dae876dbda8da9e30f700a/src/assets/projects/portfolio.jpg" alt="Portfolio — portfolio screenshot" width="640" /></a></p>
+
+  A portfolio site summarizing my career and achievements.
+
+  <sub>Astro · Tailwind CSS</sub>
+
+<a href="https://emar27181-portfolio.netlify.app/">Open project</a>
+
+</details>
+
+<details>
+  <summary><strong>Smoke Atlas</strong></summary>
+
+  <p align="center"><a href="https://smoke-map.netlify.app/"><img src="https://raw.githubusercontent.com/emar27181/my-homepage-project-Resume/f669026784873aaa07dae876dbda8da9e30f700a/src/assets/projects/smoke-atlas.jpg" alt="Smoke Atlas — portfolio screenshot" width="640" /></a></p>
+
+  A map of designated smoking areas.
+
+  <a href="https://smoke-map.netlify.app/">Open project</a>
+
+</details>
+
+<details>
+  <summary><strong>VALORANT Point Viewer</strong></summary>
+
+  <p align="center"><a href="https://valorant-point-viewer.netlify.app/"><img src="https://raw.githubusercontent.com/emar27181/my-homepage-project-Resume/f669026784873aaa07dae876dbda8da9e30f700a/src/assets/projects/valorant-point-viewer.jpg" alt="VALORANT Point Viewer — portfolio screenshot" width="640" /></a></p>
+
+  A website where you can check fixed-point videos of each VALORANT map on the map. Created as a tool for players to understand maps and develop strategies.
+
+  <a href="https://valorant-point-viewer.netlify.app/">Open project</a>
+
+</details>
+
+<details>
+  <summary><strong>TAKUS</strong></summary>
+
+  <p align="center"><a href="https://waste-tax.netlify.app/onboarding"><img src="https://raw.githubusercontent.com/emar27181/my-homepage-project-Resume/f669026784873aaa07dae876dbda8da9e30f700a/src/assets/projects/takus.jpg" alt="TAKUS — portfolio screenshot" width="640" /></a></p>
+
+  A site rebuilt from a project I created during training, reworked so that it can be used in everyday life.
+
+  <a href="https://waste-tax.netlify.app/onboarding">Open project</a>
+
+</details>
+
+<details>
+  <summary><strong>Window Brain</strong></summary>
+
+  <p align="center"><a href="https://window-brain.netlify.app/"><img src="https://raw.githubusercontent.com/emar27181/my-homepage-project-Resume/f669026784873aaa07dae876dbda8da9e30f700a/src/assets/projects/window-brain.jpg" alt="Window Brain — portfolio screenshot" width="640" /></a></p>
+
+  A site that turns an unused monitor into a stylish dashboard, letting you arrange and customize widgets such as a clock, BGM, and weather.
+
+  <a href="https://window-brain.netlify.app/">Open project</a>
+
+</details>
+
+<details>
+  <summary><strong>PAD Atras (in development)</strong></summary>
+
+  <p align="center"><a href="https://pad-atras.netlify.app/"><img src="https://raw.githubusercontent.com/emar27181/my-homepage-project-Resume/f669026784873aaa07dae876dbda8da9e30f700a/src/assets/projects/pad-atras.jpg" alt="PAD Atras (in development) — portfolio screenshot" width="640" /></a></p>
+
+  An unofficial team-building tool based on owned monsters.
+
+  <a href="https://pad-atras.netlify.app/">Open project</a>
+
+</details>
+
+<details>
+  <summary><strong>Hue &amp; Tone Recommendation App</strong></summary>
+
+  <p align="center"><a href="https://color-recommend.netlify.app/"><img src="https://raw.githubusercontent.com/emar27181/my-homepage-project-Resume/f669026784873aaa07dae876dbda8da9e30f700a/src/assets/projects/color-recommend.jpg" alt="Hue &amp; Tone Recommendation App — portfolio screenshot" width="640" /></a></p>
+
+  A demo of my research on color recommendation for illustration.
+
+  <a href="https://color-recommend.netlify.app/">Open project</a>
+
+</details>
+
+<details>
+  <summary><strong>ThrowFlowDarts</strong></summary>
+
+  <p align="center"><a href="https://throw-frow-darts.netlify.app/"><img src="https://raw.githubusercontent.com/emar27181/my-homepage-project-Resume/f669026784873aaa07dae876dbda8da9e30f700a/src/assets/projects/throw-flow-darts.jpg" alt="ThrowFlowDarts — portfolio screenshot" width="640" /></a></p>
+
+  An app that turns otherwise dull at-home darts scorekeeping into a game-like experience through sound and design.
+
+  <a href="https://throw-frow-darts.netlify.app/">Open project</a>
+
+</details>
+
+### More projects
+
+<details>
+  <summary><strong>LVME</strong></summary>
+
+  <p align="center"><a href="https://lvme-app.netlify.app/"><img src="https://raw.githubusercontent.com/emar27181/my-homepage-project-Resume/f669026784873aaa07dae876dbda8da9e30f700a/src/assets/projects/lvme.jpg" alt="LVME — portfolio screenshot" width="640" /></a></p>
+
+  Habit tracking and character progression.
+
+  <a href="https://lvme-app.netlify.app/">Open project</a>
+
+</details>
+
+<details>
+  <summary><strong>Board Game Craft</strong></summary>
+
+  <p align="center"><a href="https://board-game-craft.netlify.app/"><img src="https://raw.githubusercontent.com/emar27181/my-homepage-project-Resume/f669026784873aaa07dae876dbda8da9e30f700a/src/assets/projects/board-game-craft.jpg" alt="Board Game Craft — portfolio screenshot" width="640" /></a></p>
+
+  Create and play board games in the browser.
+
+  <a href="https://board-game-craft.netlify.app/">Open project</a>
+
+</details>
+
+<details>
+  <summary><strong>Card Pocket (Demo)</strong></summary>
+
+  <p align="center"><a href="https://card-pocket.netlify.app/"><img src="https://raw.githubusercontent.com/emar27181/my-homepage-project-Resume/f669026784873aaa07dae876dbda8da9e30f700a/src/assets/projects/card-pocket.jpg" alt="Card Pocket (Demo) — portfolio screenshot" width="640" /></a></p>
+
+  Manage membership cards digitally. A work-in-progress demo.
+
+  <a href="https://card-pocket.netlify.app/">Open project</a>
+
+</details>
+
+<details>
+  <summary><strong>Mahjong Yaku Visualizer</strong></summary>
+
+  <p align="center"><a href="https://mahjong-yaku-visualizer.netlify.app/"><img src="https://raw.githubusercontent.com/emar27181/my-homepage-project-Resume/f669026784873aaa07dae876dbda8da9e30f700a/src/assets/projects/mahjong-yaku-visualizer.jpg" alt="Mahjong Yaku Visualizer — portfolio screenshot" width="640" /></a></p>
+
+  A website for visually checking mahjong winning hands.
+
+  <a href="https://mahjong-yaku-visualizer.netlify.app/">Open project</a>
+
+</details>
+
+<details>
+  <summary><strong>Way Point Map</strong></summary>
+
+  <p align="center"><a href="https://way-point-map.netlify.app/"><img src="https://raw.githubusercontent.com/emar27181/my-homepage-project-Resume/f669026784873aaa07dae876dbda8da9e30f700a/src/assets/projects/way-point-map.jpg" alt="Way Point Map — portfolio screenshot" width="640" /></a></p>
+
+  Compare golf practice facilities on a map.
+
+  <a href="https://way-point-map.netlify.app/">Open project</a>
+
+</details>
+
+<!-- projects:end -->
 
 <p align="center">
   <img alt="Profile views" src="https://komarev.com/ghpvc/?username=emar27181&amp;color=2ea043&amp;style=flat-square&amp;label=Profile+views" />
