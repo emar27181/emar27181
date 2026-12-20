@@ -1,0 +1,36 @@
+name: Render profile phone preview
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - assets/webos-iphone.svg
+      - scripts/render-phone-preview.py
+      - .github/workflows/profile-phone-preview.yml
+permissions:
+  contents: write
+concurrency:
+  group: profile-phone-preview
+  cancel-in-progress: true
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Install rasterizer
+        run: python -m pip install 'CairoSVG==2.8.2' 'Pillow==12.1.0'
+      - name: Render embedded icons to PNG
+        run: python scripts/render-phone-preview.py
+      - name: Commit rendered asset
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add README.md assets/webos-iphone.png
+          if ! git diff --cached --quiet; then
+            git commit -m "docs: publish rasterized phone preview"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
