@@ -16,7 +16,7 @@
 ## Projects
 
 <p align="center">
-  <a href="https://develop--sandbox-hub.netlify.app/sandbox/web-os/"><img src="./assets/webos-iphone.svg" alt="iPhone-style preview of public projects" width="220" /></a>
+  <a href="https://develop--sandbox-hub.netlify.app/sandbox/web-os/"><img src="./assets/webos-iphone.png" alt="iPhone-style preview of public projects" width="220" /></a>
 </p>
 
 <p align="center">
