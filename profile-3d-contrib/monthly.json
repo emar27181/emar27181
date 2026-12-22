@@ -170,7 +170,7 @@
       "month": "2026-12",
       "start": "2026-12-01",
       "end": "2026-12-22",
-      "total": 1799,
+      "total": 1820,
       "activeDays": 20,
       "partial": true,
       "breakdown": {
@@ -178,7 +178,7 @@
         "prs": 3,
         "issues": 0,
         "reviews": 0,
-        "other": 1740
+        "other": 1761
       }
     }
   ]
