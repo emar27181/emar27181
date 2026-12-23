@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-22",
+  "asOf": "2026-12-23",
   "months": [
     {
       "month": "2026-01",
@@ -169,16 +169,16 @@
     {
       "month": "2026-12",
       "start": "2026-12-01",
-      "end": "2026-12-22",
-      "total": 1820,
-      "activeDays": 20,
+      "end": "2026-12-23",
+      "total": 1822,
+      "activeDays": 21,
       "partial": true,
       "breakdown": {
         "commits": 56,
         "prs": 3,
         "issues": 0,
         "reviews": 0,
-        "other": 1761
+        "other": 1763
       }
     }
   ]
