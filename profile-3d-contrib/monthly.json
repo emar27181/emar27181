@@ -1,21 +1,6 @@
 {
-  "asOf": "2026-12-31",
+  "asOf": "2027-01-01",
   "months": [
-    {
-      "month": "2026-01",
-      "start": "2026-01-01",
-      "end": "2026-01-31",
-      "total": 22,
-      "activeDays": 6,
-      "partial": false,
-      "breakdown": {
-        "commits": 2,
-        "prs": 2,
-        "issues": 0,
-        "reviews": 0,
-        "other": 18
-      }
-    },
     {
       "month": "2026-02",
       "start": "2026-02-01",
@@ -170,7 +155,7 @@
       "month": "2026-12",
       "start": "2026-12-01",
       "end": "2026-12-31",
-      "total": 2139,
+      "total": 2140,
       "activeDays": 29,
       "partial": false,
       "breakdown": {
@@ -178,7 +163,22 @@
         "prs": 13,
         "issues": 0,
         "reviews": 0,
-        "other": 2070
+        "other": 2071
+      }
+    },
+    {
+      "month": "2027-01",
+      "start": "2027-01-01",
+      "end": "2027-01-01",
+      "total": 31,
+      "activeDays": 1,
+      "partial": true,
+      "breakdown": {
+        "commits": 0,
+        "prs": 3,
+        "issues": 0,
+        "reviews": 0,
+        "other": 28
       }
     }
   ]
